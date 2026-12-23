@@ -1,0 +1,255 @@
+slice	accession	length	organism	taxid	mean_pLDDT	uniref90_class	uniref90_cluster
+bacteria	A0A085WCH0	74	Hyalangium minutum	394096	97.38	strict_singleton_or_sametaxon	UniRef90_A0A085WCH0
+bacteria	A0A017T2W3	84	Chondromyces apiculatus (strain DSM 436 / NBRC 100084 / Cm a2)	1192034	96.19	strict_singleton_or_sametaxon	UniRef90_A0A017T2W3
+bacteria	A0A090EA28	76	Mesorhizobium plurifarium	69974	95.25	strict_singleton_or_sametaxon	UniRef90_A0A090EA28
+bacteria	A0A068NQ80	107	Fimbriimonas ginsengisoli Gsoil 348	661478	94.62	strict_singleton_or_sametaxon	UniRef90_A0A068NQ80
+bacteria	A0A090CYD7	79	Candidatus Criblamydia sequanensis CRIB-18	1437425	94.56	strict_singleton_or_sametaxon	UniRef90_A0A090CYD7
+phage	A0A6G9LNY0	62	Enterococcus phage vipetofem	2719594	94.51	same_genus_mate	UniRef90_A0A6G9LNY0
+phage	A0A2K9VHL3	111	Pseudomonas phage Littlefix	2079289	94.43	same_genus_mate	UniRef90_A0A2K9VHL3
+phage	A0A1W6JQ52	102	Staphylococcus virus IME1354_01	3070820	94.3	strict_singleton_or_sametaxon	UniRef90_A0A1W6JQ52
+bacteria	A0A085BIT1	68	Epilithonimonas lactis	421072	94.19	cross_genus_mate_FAILS_orphan_test	UniRef90_A0A376EAH5
+bacteria	A0A085W3P1	267	Hyalangium minutum	394096	93.56	strict_singleton_or_sametaxon	UniRef90_A0A085W3P1
+bacteria	A0A062XN14	149	Thermoanaerobaculum aquaticum	1312852	93.5	strict_singleton_or_sametaxon	UniRef90_A0A062XN14
+bacteria	A0A011UIE8	61	Aquamicrobium defluvii	69279	93.12	same_genus_mate	UniRef90_A0A011UIE8
+bacteria	A0A080M840	283	Candidatus Accumulibacter cognatus	2954383	93.06	same_genus_mate	UniRef90_A0A080M840
+phage	E3SJG6	129	Synechococcus phage S-ShM2	445683	92.97	strict_singleton_or_sametaxon	UniRef90_E3SJG6
+phage	Q1A0C5	78	Mycobacterium phage Che12	2911435	92.95	strict_singleton_or_sametaxon	UniRef90_Q1A0C5
+bacteria	A0A085ZXH2	228	Chryseobacterium luteum	421531	92.94	strict_singleton_or_sametaxon	UniRef90_A0A085ZXH2
+bacteria	A0A058ZI84	158	Actibacterium atlanticum	1461693	92.88	strict_singleton_or_sametaxon	UniRef90_A0A058ZI84
+bacteria	A0A069PI68	167	Caballeronia glathei	60547	92.75	strict_singleton_or_sametaxon	UniRef90_A0A069PI68
+bacteria	A0A086N1K8	177	Streptomyces mutabilis	67332	92.31	same_genus_mate	UniRef90_A0A086N1K8
+phage	A0A385EFV7	124	Caulobacter phage CcrBL9	2283270	92.14	strict_singleton_or_sametaxon	UniRef90_A0A385EFV7
+bacteria	A0A089YL56	73	Pseudomonas rhizosphaerae	216142	91.94	same_genus_mate	UniRef90_A0A0C2EUJ2
+bacteria	A0A090BVP8	225	Thioploca ingrica	40754	91.88	strict_singleton_or_sametaxon	UniRef90_A0A090BVP8
+bacteria	A0A016QJP4	86	Deinococcus phoenicis	1476583	91.81	same_genus_mate	UniRef90_A0A016QJP4
+bacteria	A0A081XTH9	200	Streptomyces toyocaensis	55952	91.56	cross_genus_mate_FAILS_orphan_test	UniRef90_A0ABQ2U6J0
+bacteria	A0A089MA89	119	Paenibacillus graminis	189425	91.56	strict_singleton_or_sametaxon	UniRef90_A0A089MA89
+bacteria	A0A085Z2M9	205	Chryseobacterium formosense	236814	91.38	strict_singleton_or_sametaxon	UniRef90_A0A085Z2M9
+bacteria	A0A023BV73	156	Aquimarina atlantica	1317122	91.25	strict_singleton_or_sametaxon	UniRef90_A0A023BV73
+phage	A0A481W5M5	87	Pseudomonas phage Psa21	2530023	91.17	strict_singleton_or_sametaxon	UniRef90_A0A481W5M5
+bacteria	A0A086A7C0	165	Flavobacterium hydatis (Cytophaga aquatilis)	991	91.12	strict_singleton_or_sametaxon	UniRef90_A0A086A7C0
+phage	A0A6B9XZJ1	171	Enterobacter phage vB_EclM_CIP9	2696340	91.1	strict_singleton_or_sametaxon	UniRef90_A0A6B9XZJ1
+bacteria	A0A085WC14	156	Hyalangium minutum	394096	90.75	strict_singleton_or_sametaxon	UniRef90_A0A085WC14
+bacteria	A0A031MG03	148	Halopseudomonas bauzanensis	653930	90.75	strict_singleton_or_sametaxon	UniRef90_A0A031MG03
+bacteria	A0A024HE24	640	Pseudomonas knackmussii (strain DSM 6978 / CCUG 54928 / LMG 23759 / B13)	1301098	90.62	strict_singleton_or_sametaxon	UniRef90_A0A024HE24
+bacteria	A0A086N0L7	359	Streptomyces mutabilis	67332	90.62	cross_genus_mate_FAILS_orphan_test	UniRef90_A0ABM5R3N6
+bacteria	A0A075JP20	141	Dermacoccus nishinomiyaensis	1274	90.56	strict_singleton_or_sametaxon	UniRef90_A0A075JP20
+bacteria	A0A090ABH8	370	Thioploca ingrica	40754	90.56	strict_singleton_or_sametaxon	UniRef90_A0A090ABH8
+bacteria	A0A087LX00	201	Devosia riboflavina	46914	90.56	strict_singleton_or_sametaxon	UniRef90_A0A087LX00
+bacteria	A0A089LU37	150	Paenibacillus stellifer	169760	90.56	strict_singleton_or_sametaxon	UniRef90_A0A089LU37
+bacteria	A0A069QE88	50	Hoylesella loescheii DSM 19665 = JCM 12249 = ATCC 15930	1122985	90.25	strict_singleton_or_sametaxon	UniRef90_A0A069QE88
+bacteria	A0A084UDL9	120	Nitratireductor basaltis	472175	89.88	strict_singleton_or_sametaxon	UniRef90_A0A084UDL9
+bacteria	A0A072ND15	73	Marinobacter nitratireducens	1137280	89.88	same_genus_mate	UniRef90_A0A072ND15
+phage	A0A6B9X7S3	107	Escherichia phage alia	2696379	89.85	same_genus_mate	UniRef90_J3JSC2
+bacteria	A0A075V4K6	330	Amycolatopsis japonica	208439	89.75	strict_singleton_or_sametaxon	UniRef90_A0A075V4K6
+bacteria	A0A090S4M3	160	Vibrio maritimus	990268	89.69	strict_singleton_or_sametaxon	UniRef90_A0A090S4M3
+phage	A0A0K1LM77	132	Caulobacter phage Seuss	1675601	89.65	strict_singleton_or_sametaxon	UniRef90_A0A0K1LM77
+bacteria	A0A086MZS4	222	Streptomyces mutabilis	67332	89.62	strict_singleton_or_sametaxon	UniRef90_A0A086MZS4
+phage	A0A343JP80	51	Lactococcus phage 38503	2029662	89.59	same_genus_mate	UniRef90_A0A343JNX4
+bacteria	A0A023BTV2	100	Aquimarina atlantica	1317122	89.44	strict_singleton_or_sametaxon	UniRef90_A0A023BTV2
+phage	A0A1Y0T0Y0	153	Pseudomonas phage Noxifer	2006684	89.38	strict_singleton_or_sametaxon	UniRef90_A0A1Y0T0Y0
+bacteria	A0A084JE53	189	Clostridium sulfidigenes	318464	89.38	strict_singleton_or_sametaxon	UniRef90_A0A084JE53
+bacteria	A0A031MEU1	209	Halopseudomonas bauzanensis	653930	89.31	strict_singleton_or_sametaxon	UniRef90_A0A031MEU1
+phage	A0A068F8Y9	56	Mycobacterium phage Gaia	1486472	89.22	strict_singleton_or_sametaxon	UniRef90_A0A068F8Y9
+bacteria	A0A078KTW6	279	[Clostridium] cellulosi	29343	89.12	cross_genus_mate_FAILS_orphan_test	UniRef90_A0A078KTW6
+bacteria	A0A068SN93	227	Neorhizobium galegae bv. orientalis str. HAMBI 540	1028800	89.0	strict_singleton_or_sametaxon	UniRef90_A0A068SN93
+bacteria	A0A086PBE5	192	Sphingobium herbicidovorans (strain ATCC 700291 / DSM 11019 / CCUG 56400 / KCTC 2939 / LMG 18315 / NBRC 16415 / MH) (Sphingomonas herbicidovorans)	1219045	88.88	same_genus_mate	UniRef90_A0A086PBE5
+bacteria	A0A017T0D9	219	Chondromyces apiculatus (strain DSM 436 / NBRC 100084 / Cm a2)	1192034	88.88	strict_singleton_or_sametaxon	UniRef90_A0A017T0D9
+bacteria	A0A074L5I5	60	Anditalea andensis	1048983	88.75	strict_singleton_or_sametaxon	UniRef90_A0A074L5I5
+bacteria	A0A085ZC67	154	Chryseobacterium luteum	421531	88.56	strict_singleton_or_sametaxon	UniRef90_A0A085ZC67
+bacteria	A0A077M1H8	246	Nostocoides japonicum T1-X7	1194083	88.56	strict_singleton_or_sametaxon	UniRef90_A0A077M1H8
+phage	A0A7G9A2J3	85	Mycobacterium phage Estes	2759459	88.48	strict_singleton_or_sametaxon	UniRef90_A0A7G9A2J3
+phage	K4I3M6	122	Salmonella phage SSE121	1204529	88.41	strict_singleton_or_sametaxon	UniRef90_K4I3M6
+bacteria	A0A087AI12	183	Bifidobacterium choerinum	35760	88.38	same_genus_mate	UniRef90_A0A087AI12
+phage	A0A2L0UZC2	164	Agrobacterium phage Atu_ph07	2024264	88.32	strict_singleton_or_sametaxon	UniRef90_A0A2L0UZC2
+bacteria	A0A014NBM6	138	Erwinia mallotivora	69222	88.31	same_genus_mate	UniRef90_A0ABV3N5E5
+bacteria	A0A085W6W3	156	Hyalangium minutum	394096	88.31	strict_singleton_or_sametaxon	UniRef90_A0A085W6W3
+bacteria	A0A074U4P0	147	Thioclava dalianensis	1185766	87.81	strict_singleton_or_sametaxon	UniRef90_A0A074U4P0
+bacteria	A0A081P3B4	115	Paenibacillus tyrphae	1501230	87.81	same_genus_mate	UniRef90_A0A163XJ06
+bacteria	A0A086AIJ5	239	Flavobacterium hydatis (Cytophaga aquatilis)	991	87.75	strict_singleton_or_sametaxon	UniRef90_A0A086AIJ5
+bacteria	A0A062U9Z0	215	Hyphomonas beringensis	1280946	87.56	strict_singleton_or_sametaxon	UniRef90_A0A062U9Z0
+bacteria	A0A081XX21	87	Streptomyces toyocaensis	55952	87.38	strict_singleton_or_sametaxon	UniRef90_A0A081XX21
+bacteria	A0A089LWY7	298	Paenibacillus stellifer	169760	87.38	strict_singleton_or_sametaxon	UniRef90_A0A089LWY7
+bacteria	A0A090T060	102	Vibrio maritimus	990268	87.31	same_genus_mate	UniRef90_A0AAU8BRC9
+bacteria	A0A024K5R4	509	Mycobacterium triplex	47839	87.25	same_genus_mate	UniRef90_A0A024K5R4
+bacteria	A0A066U9K4	330	Amycolatopsis rifamycinica	287986	87.25	same_genus_mate	UniRef90_A0A1H4QB77
+phage	V9IQH5	298	Stenotrophomonas phage Smp131	1168563	87.2	strict_singleton_or_sametaxon	UniRef90_V9IQH5
+bacteria	A0A069D6K0	362	Bacteroides graminisolvens DSM 19988 = JCM 15093	1121097	87.12	strict_singleton_or_sametaxon	UniRef90_A0A069D6K0
+bacteria	A0A085BHD0	166	Epilithonimonas lactis	421072	87.06	strict_singleton_or_sametaxon	UniRef90_A0A085BHD0
+bacteria	A0A090XSI9	91	Paenibacillus macerans (Bacillus macerans)	44252	86.88	strict_singleton_or_sametaxon	UniRef90_A0A090XSI9
+phage	V9LZN5	87	Vibrio phage VP4B	1262540	86.85	strict_singleton_or_sametaxon	UniRef90_V9LZN5
+bacteria	A0A085BLJ2	115	Epilithonimonas lactis	421072	86.75	strict_singleton_or_sametaxon	UniRef90_A0A085BLJ2
+bacteria	A0A087M175	172	Devosia riboflavina	46914	86.75	strict_singleton_or_sametaxon	UniRef90_A0A087M175
+bacteria	A0A090IXD5	149	Caldibacillus thermoamylovorans	35841	86.62	strict_singleton_or_sametaxon	UniRef90_A0A090IXD5
+phage	H9C0U4	108	Aeromonas phage vB_AsaM-56	1127514	86.59	strict_singleton_or_sametaxon	UniRef90_H9C0U4
+bacteria	A0A024GYK3	50	Pseudarthrobacter siccitolerans	861266	86.44	strict_singleton_or_sametaxon	UniRef90_A0A024GYK3
+phage	A0A7L8ZJI1	65	Enterococcus phage 9184	2763103	86.41	strict_singleton_or_sametaxon	UniRef90_A0A7L8ZJI1
+bacteria	A0A087MFL1	213	Arenimonas donghaensis DSM 18148 = HO3-R19	1121014	86.31	same_genus_mate	UniRef90_A0A087MFL1
+phage	A0A1Y0SYH2	110	Pseudomonas phage Phabio	2006668	86.3	strict_singleton_or_sametaxon	UniRef90_A0A1Y0SYH2
+bacteria	A0A078KWM6	441	Legionella massiliensis	1034943	86.19	strict_singleton_or_sametaxon	UniRef90_A0A078KWM6
+bacteria	A0A060UQY1	127	Acidithiobacillus ferrivorans	160808	86.19	same_genus_mate	UniRef90_A0A179BEL8
+bacteria	A0A090MN18	118	Afipia felis (Cat scratch disease bacillus)	1035	86.06	same_genus_mate	UniRef90_A0A090MN18
+bacteria	A0A010YYV5	64	Cryptosporangium arvum DSM 44712	927661	86.0	same_genus_mate	UniRef90_A0A010YYV5
+bacteria	A0A085WES6	138	Hyalangium minutum	394096	86.0	strict_singleton_or_sametaxon	UniRef90_A0A085WES6
+phage	E1A268	73	Aeromonas phage phiAS5	879630	85.97	strict_singleton_or_sametaxon	UniRef90_E1A268
+bacteria	A0A085WW42	91	Hyalangium minutum	394096	85.88	strict_singleton_or_sametaxon	UniRef90_A0A085WW42
+phage	M4QRZ7	92	Synechococcus phage S-SKS1	754042	85.86	strict_singleton_or_sametaxon	UniRef90_M4QRZ7
+bacteria	A0A091B9P3	425	Arenimonas metalli CF5-1	1384056	85.81	strict_singleton_or_sametaxon	UniRef90_A0A091B9P3
+bacteria	A0A085VWG4	498	Hyalangium minutum	394096	85.81	strict_singleton_or_sametaxon	UniRef90_A0A085VWG4
+phage	E5EQ18	99	Acinetobacter phage Acj9	760939	85.76	strict_singleton_or_sametaxon	UniRef90_E5EQ18
+phage	A0A172Q0N4	129	Acinetobacter phage vB_AbaM_ME3	1837876	85.74	strict_singleton_or_sametaxon	UniRef90_A0A172Q0N4
+bacteria	A0A075P406	457	Alteromonas australica	589873	85.69	strict_singleton_or_sametaxon	UniRef90_A0A075P406
+bacteria	A0A085WMM7	276	Hyalangium minutum	394096	85.69	strict_singleton_or_sametaxon	UniRef90_A0A085WMM7
+bacteria	A0A023D5A5	94	Acidomonas methanolica NBRC 104435	1231351	85.62	strict_singleton_or_sametaxon	UniRef90_A0A023D5A5
+phage	V5Q8U9	162	Xylella phage Salvo	1415147	85.56	strict_singleton_or_sametaxon	UniRef90_V5Q8U9
+bacteria	A0A016QK01	91	Deinococcus phoenicis	1476583	85.56	strict_singleton_or_sametaxon	UniRef90_A0A016QK01
+bacteria	A0A085ZH53	68	Chryseobacterium luteum	421531	85.56	same_genus_mate	UniRef90_A0A085ZH53
+bacteria	A0A069P604	60	Caballeronia glathei	60547	85.56	strict_singleton_or_sametaxon	UniRef90_A0A069P604
+phage	A0A1Y0SY48	160	Pseudomonas phage Noxifer	2006684	85.47	strict_singleton_or_sametaxon	UniRef90_A0A1Y0SY48
+phage	R4TAA2	81	Haloarcula californiae tailed virus 1	1273746	85.44	strict_singleton_or_sametaxon	UniRef90_R4TAA2
+bacteria	A0A010ZQM8	663	Cryptosporangium arvum DSM 44712	927661	85.44	strict_singleton_or_sametaxon	UniRef90_A0A010ZQM8
+bacteria	A0A085BIA5	346	Epilithonimonas lactis	421072	85.19	strict_singleton_or_sametaxon	UniRef90_A0A085BIA5
+bacteria	A0A074LRN5	289	Tumebacillus flagellatus	1157490	85.06	strict_singleton_or_sametaxon	UniRef90_A0A074LRN5
+bacteria	A0A086BK56	221	Chryseobacterium piperi	558152	84.94	strict_singleton_or_sametaxon	UniRef90_A0A086BK56
+bacteria	A0A089LHD0	130	Paenibacillus borealis	160799	84.94	strict_singleton_or_sametaxon	UniRef90_A0A089LHD0
+bacteria	A0A076N144	131	Amycolatopsis methanolica 239	1068978	84.81	strict_singleton_or_sametaxon	UniRef90_A0A076N144
+phage	A0A222YVQ6	58	Synechococcus phage Bellamy	2023996	84.75	strict_singleton_or_sametaxon	UniRef90_A0A222YVQ6
+bacteria	A0A011P2L3	715	Accumulibacter regalis	522306	84.56	strict_singleton_or_sametaxon	UniRef90_A0A011P2L3
+bacteria	A0A086A674	106	Chryseobacterium soli	445961	84.44	strict_singleton_or_sametaxon	UniRef90_A0A086A674
+bacteria	A0A066YQ26	115	Kitasatospora cheerisanensis KCTC 2395	1348663	84.44	strict_singleton_or_sametaxon	UniRef90_A0A066YQ26
+bacteria	A0A022PKP1	232	Photorhabdus aegyptia	2805098	84.38	same_genus_mate	UniRef90_A0A022PKP1
+bacteria	A0A089WVE7	103	Pseudomonas cremoricolorata	157783	84.38	same_genus_mate	UniRef90_A0A089WVE7
+bacteria	A0A087EH80	175	Bifidobacterium tsurumiense	356829	84.31	strict_singleton_or_sametaxon	UniRef90_A0A087EH80
+bacteria	A0A074L2Y8	242	Anditalea andensis	1048983	84.31	strict_singleton_or_sametaxon	UniRef90_A0A074L2Y8
+bacteria	A0A081PLT3	387	Pedobacter antarcticus 4BY	1358423	84.25	same_genus_mate	UniRef90_A0A081PLT3
+bacteria	A0A076G3L2	280	Acinetobacter baumannii TYTH-1	1100841	84.25	cross_genus_mate_FAILS_orphan_test	UniRef90_A0A0D5YP14
+bacteria	A0A081XLQ5	436	Streptomyces toyocaensis	55952	84.12	cross_genus_mate_FAILS_orphan_test	UniRef90_A0ABP6TRL9
+bacteria	A0A085VZC7	294	Hyalangium minutum	394096	84.12	strict_singleton_or_sametaxon	UniRef90_A0A085VZC7
+phage	J9PV70	62	Bacillus phage BCD7	1136534	84.1	strict_singleton_or_sametaxon	UniRef90_J9PV70
+bacteria	A0A062U4P1	124	Hyphomonas chukchiensis	1280947	84.06	strict_singleton_or_sametaxon	UniRef90_A0A062U4P1
+bacteria	A0A068SS59	85	Neorhizobium galegae bv. orientalis str. HAMBI 540	1028800	83.94	cross_genus_mate_FAILS_orphan_test	UniRef90_A0A068SS59
+phage	A0A455VJD8	78	Lactococcus phage phiQ1	2488571	83.76	strict_singleton_or_sametaxon	UniRef90_A0A455VJD8
+bacteria	A0A089LRM7	235	Paenibacillus stellifer	169760	83.75	strict_singleton_or_sametaxon	UniRef90_A0A089LRM7
+bacteria	A0A017SXV7	323	Chondromyces apiculatus (strain DSM 436 / NBRC 100084 / Cm a2)	1192034	83.56	strict_singleton_or_sametaxon	UniRef90_A0A017SXV7
+bacteria	A0A064CAD9	195	Mycolicibacterium aromaticivorans JS19b1 = JCM 16368	1440774	83.56	strict_singleton_or_sametaxon	UniRef90_A0A064CD66
+bacteria	A0A069NRL2	154	Caballeronia grimmiae	1071679	83.56	same_genus_mate	UniRef90_A0A158A691
+bacteria	A0A086B2T1	68	Chryseobacterium piperi	558152	83.5	strict_singleton_or_sametaxon	UniRef90_A0A086B2T1
+bacteria	A0A073CIT0	496	Planktothrix agardhii (strain NIVA-CYA 126/8)	388467	83.44	same_genus_mate	UniRef90_A0A073CIT0
+phage	A0A2U8UPD2	74	Streptomyces phage Ibantik	2182397	83.43	strict_singleton_or_sametaxon	UniRef90_A0A2U8UPD2
+bacteria	A0A069QJY4	171	Hoylesella loescheii DSM 19665 = JCM 12249 = ATCC 15930	1122985	83.25	strict_singleton_or_sametaxon	UniRef90_A0A069QJY4
+bacteria	A0A059FX94	130	Hyphomonas hirschiana VP5	1280951	83.12	same_genus_mate	UniRef90_Q0C156
+bacteria	A0A090EZZ9	82	Mesorhizobium plurifarium	69974	82.75	same_genus_mate	UniRef90_A0ABV1YED7
+phage	A0A4Y5FFS3	89	Lactobacillus phage SAC12B	2510941	82.7	same_genus_mate	UniRef90_A0A4Y5FFS3
+bacteria	A0A075UYZ5	73	Amycolatopsis japonica	208439	82.62	strict_singleton_or_sametaxon	UniRef90_A0A075UYZ5
+bacteria	A0A090W2Z2	67	Jejuia pallidilutea	504487	82.5	strict_singleton_or_sametaxon	UniRef90_A0A090W2Z2
+phage	A0A6B9J9Z8	77	Erwinia phage Hena1	2678601	82.44	strict_singleton_or_sametaxon	UniRef90_A0A6B9J9Z8
+bacteria	A0A075P0X5	216	Alteromonas australica	589873	82.38	strict_singleton_or_sametaxon	UniRef90_A0A075P0X5
+bacteria	A0A086BM79	154	Chryseobacterium piperi	558152	82.31	strict_singleton_or_sametaxon	UniRef90_A0A086BM79
+phage	A0A023ZWB3	85	Mycobacterium phage MosMoris	1471542	82.21	same_genus_mate	UniRef90_G1BNA2
+bacteria	A0A078L188	134	Legionella massiliensis	1034943	82.19	strict_singleton_or_sametaxon	UniRef90_A0A078L188
+bacteria	A0A037ZFI2	122	Actibacterium mucosum KCTC 23349	1454373	82.12	strict_singleton_or_sametaxon	UniRef90_A0A037ZFI2
+bacteria	A0A073IV51	64	Synergistes jonesii	2754	81.75	strict_singleton_or_sametaxon	UniRef90_A0A073IV51
+bacteria	A0A089X482	64	Streptomyces glaucescens	1907	81.75	same_genus_mate	UniRef90_A0A089X482
+bacteria	A0A066Z5Y2	94	Kitasatospora cheerisanensis KCTC 2395	1348663	81.69	strict_singleton_or_sametaxon	UniRef90_A0A066Z5Y2
+bacteria	A0A017SV09	146	Chondromyces apiculatus (strain DSM 436 / NBRC 100084 / Cm a2)	1192034	81.69	strict_singleton_or_sametaxon	UniRef90_A0A017SV09
+bacteria	A0A059G6M7	140	Hyphomonas oceanitis SCH89	1280953	81.5	same_genus_mate	UniRef90_A0A062USA0
+bacteria	A0A073KNZ3	106	Shewanella xiamenensis	332186	81.44	same_genus_mate	UniRef90_A0ABV4VFB1
+bacteria	A0A090T4L9	141	Vibrio maritimus	990268	81.38	strict_singleton_or_sametaxon	UniRef90_A0A090T4L9
+bacteria	A0A017RQY8	111	Fervidicella metallireducens AeB	1403537	81.31	strict_singleton_or_sametaxon	UniRef90_A0A017RQY8
+bacteria	A0A069NKW4	103	Caballeronia grimmiae	1071679	81.25	cross_genus_mate_FAILS_orphan_test	UniRef90_A0A0L0MB69
+bacteria	A0A086ZHC9	168	Bifidobacterium bohemicum DSM 22767	1437606	81.25	strict_singleton_or_sametaxon	UniRef90_A0A086ZHC9
+bacteria	A0A085Z446	82	Chryseobacterium formosense	236814	81.25	strict_singleton_or_sametaxon	UniRef90_A0A085Z446
+bacteria	A0A081PHC5	334	Pedobacter antarcticus 4BY	1358423	81.19	strict_singleton_or_sametaxon	UniRef90_A0A081PHC5
+phage	A0A2I7RS20	126	Vibrio phage 1.224.A._10N.261.48.B1	1881226	81.16	same_genus_mate	UniRef90_A0A2I7RS20
+bacteria	A0A087DG93	100	Bifidobacterium stellenboschense	762211	81.0	same_genus_mate	UniRef90_A0A087DG93
+bacteria	A0A066UCQ5	249	Amycolatopsis rifamycinica	287986	80.94	same_genus_mate	UniRef90_A0A066UCQ5
+bacteria	A0A090YQQ3	193	Paenibacillus macerans (Bacillus macerans)	44252	80.88	strict_singleton_or_sametaxon	UniRef90_A0A090YQQ3
+bacteria	A0A073JWU6	96	Bacillus manliponensis	574376	80.81	strict_singleton_or_sametaxon	UniRef90_A0A073JWU6
+bacteria	A0A085WFR4	242	Hyalangium minutum	394096	80.75	strict_singleton_or_sametaxon	UniRef90_A0A085WFR4
+bacteria	A0A074KY24	158	Anditalea andensis	1048983	80.56	strict_singleton_or_sametaxon	UniRef90_A0A074KY24
+bacteria	A0A090DXF1	249	Candidatus Criblamydia sequanensis CRIB-18	1437425	80.5	strict_singleton_or_sametaxon	UniRef90_A0A090DXF1
+bacteria	A0A078L2H3	131	Legionella massiliensis	1034943	80.5	strict_singleton_or_sametaxon	UniRef90_A0A078L2H3
+bacteria	A0A017TFS9	164	Chondromyces apiculatus (strain DSM 436 / NBRC 100084 / Cm a2)	1192034	80.38	strict_singleton_or_sametaxon	UniRef90_A0A017TFS9
+bacteria	A0A017T6L9	287	Chondromyces apiculatus (strain DSM 436 / NBRC 100084 / Cm a2)	1192034	80.31	same_genus_mate	UniRef90_A0A017T6L9
+bacteria	A0A090RP52	60	Vibrio maritimus	990268	80.25	strict_singleton_or_sametaxon	UniRef90_A0A090RP52
+bacteria	A0A081NUV4	63	Paenibacillus tyrphae	1501230	79.94	strict_singleton_or_sametaxon	UniRef90_A0A081NUV4
+bacteria	A0A072MYZ3	82	Marinobacter nitratireducens	1137280	79.94	strict_singleton_or_sametaxon	UniRef90_A0A072MYZ3
+bacteria	A0A059G9B9	198	Hyphomonas oceanitis SCH89	1280953	79.75	strict_singleton_or_sametaxon	UniRef90_A0A059G9B9
+bacteria	A0A078L4F6	624	Legionella massiliensis	1034943	79.56	strict_singleton_or_sametaxon	UniRef90_A0A078L4F6
+bacteria	A0A051UAC9	351	Mycobacterium [tuberculosis] TKK-01-0051	1324261	79.44	strict_singleton_or_sametaxon	UniRef90_A0A051UAC9
+bacteria	A0A090IS41	705	Caldibacillus thermoamylovorans	35841	79.44	strict_singleton_or_sametaxon	UniRef90_A0A090IS41
+bacteria	A0A068NJE0	300	Fimbriimonas ginsengisoli Gsoil 348	661478	79.44	strict_singleton_or_sametaxon	UniRef90_A0A068NJE0
+bacteria	A0A085WX21	163	Hyalangium minutum	394096	79.38	strict_singleton_or_sametaxon	UniRef90_A0A085WX21
+bacteria	A0A090MMX9	52	Afipia felis (Cat scratch disease bacillus)	1035	79.38	strict_singleton_or_sametaxon	UniRef90_A0A090MMX9
+bacteria	A0A074TJI7	197	Thioclava dalianensis	1185766	79.19	strict_singleton_or_sametaxon	UniRef90_A0A074TJI7
+phage	A0A173GBL3	244	Bacillus phage SalinJah	1837830	79.02	same_genus_mate	UniRef90_A0A173GBL3
+bacteria	A0A024H5F3	87	Pseudarthrobacter siccitolerans	861266	78.75	strict_singleton_or_sametaxon	UniRef90_A0A024H5F3
+bacteria	A0A021VSW3	349	Actinotalea ferrariae CF5-4	948458	78.69	strict_singleton_or_sametaxon	UniRef90_A0A021VSW3
+bacteria	A0A081C730	146	Vecturithrix granuli	1499967	78.69	strict_singleton_or_sametaxon	UniRef90_A0A081C730
+bacteria	A0A021VTI6	159	Actinotalea ferrariae CF5-4	948458	78.62	strict_singleton_or_sametaxon	UniRef90_A0A021VTI6
+bacteria	A0A080M7P4	156	Candidatus Accumulibacter cognatus	2954383	78.56	cross_genus_mate_FAILS_orphan_test	UniRef90_A0A5S4FAS6
+bacteria	A0A087DU55	106	Bifidobacterium subtile	77635	78.44	strict_singleton_or_sametaxon	UniRef90_A0A087DU55
+bacteria	A0A089ML78	181	Paenibacillus borealis	160799	78.31	same_genus_mate	UniRef90_A0ABX1YMT2
+bacteria	A0A085Z3W1	90	Chryseobacterium formosense	236814	78.31	strict_singleton_or_sametaxon	UniRef90_A0A085Z3W1
+bacteria	A0A091AT33	342	Arenimonas oryziterrae DSM 21050 = YC6267	1121015	78.25	strict_singleton_or_sametaxon	UniRef90_A0A091AT33
+bacteria	A0A058ZKJ2	70	Actibacterium atlanticum	1461693	78.19	strict_singleton_or_sametaxon	UniRef90_A0A058ZKJ2
+bacteria	A0A017TID4	53	Chondromyces apiculatus (strain DSM 436 / NBRC 100084 / Cm a2)	1192034	78.19	strict_singleton_or_sametaxon	UniRef90_A0A017TID4
+bacteria	A0A090BV87	68	Thioploca ingrica	40754	78.19	strict_singleton_or_sametaxon	UniRef90_A0A090BV87
+phage	A0A7M1RUH8	281	uncultured phage cr272_1	2772094	78.14	strict_singleton_or_sametaxon	UniRef90_A0A7M1RUH8
+bacteria	A0A075JVN6	122	Dyella japonica A8	1217721	78.06	strict_singleton_or_sametaxon	UniRef90_A0A075JVN6
+bacteria	A0A066WU91	174	Flavobacterium seoulense	1492738	78.0	strict_singleton_or_sametaxon	UniRef90_A0A066WU91
+bacteria	A0A075UR43	393	Amycolatopsis japonica	208439	77.5	same_genus_mate	UniRef90_A0A193C464
+bacteria	A0A060NYE1	299	Serpentinimonas maccroryi	1458426	77.5	strict_singleton_or_sametaxon	UniRef90_A0A060NYE1
+bacteria	A0A085WKB9	59	Hyalangium minutum	394096	77.44	strict_singleton_or_sametaxon	UniRef90_A0A085WKB9
+bacteria	A0A023X6V7	242	Rubrobacter radiotolerans (Arthrobacter radiotolerans)	42256	77.44	strict_singleton_or_sametaxon	UniRef90_A0A023X6V7
+bacteria	A0A087CGH3	166	Bifidobacterium psychraerophilum	218140	77.38	strict_singleton_or_sametaxon	UniRef90_A0A087CGH3
+bacteria	A0A067W987	192	Bartonella koehlerae C-29	1134510	77.38	strict_singleton_or_sametaxon	UniRef90_A0A067W987
+bacteria	A0A069D400	90	Bacteroides graminisolvens DSM 19988 = JCM 15093	1121097	77.25	strict_singleton_or_sametaxon	UniRef90_A0A069CYL9
+bacteria	A0A017STC8	317	Chondromyces apiculatus (strain DSM 436 / NBRC 100084 / Cm a2)	1192034	77.25	strict_singleton_or_sametaxon	UniRef90_A0A017STC8
+bacteria	A0A077MA96	153	Nostocoides jenkinsii Ben 74	1193518	77.19	strict_singleton_or_sametaxon	UniRef90_A0A077MA96
+bacteria	A0A014M7R7	105	Erwinia mallotivora	69222	77.0	strict_singleton_or_sametaxon	UniRef90_A0A014M7R7
+bacteria	A0A077MAB2	204	Nostocoides jenkinsii Ben 74	1193518	76.94	strict_singleton_or_sametaxon	UniRef90_A0A077MAB2
+bacteria	A0A081PJC8	162	Pedobacter antarcticus 4BY	1358423	76.88	strict_singleton_or_sametaxon	UniRef90_A0A081PJC8
+bacteria	A0A075R493	133	Brevibacillus laterosporus LMG 15441	1042163	76.69	strict_singleton_or_sametaxon	UniRef90_A0A075R493
+bacteria	A0A089Z5N4	88	Streptomyces glaucescens	1907	76.44	same_genus_mate	UniRef90_A0A089Z5N4
+bacteria	A0A074LW83	66	Tumebacillus flagellatus	1157490	76.12	strict_singleton_or_sametaxon	UniRef90_A0A074LW83
+bacteria	A0A021VXG0	172	Actinotalea ferrariae CF5-4	948458	76.06	strict_singleton_or_sametaxon	UniRef90_A0A021VXG0
+bacteria	A0A087B986	70	Bifidobacterium magnum	1692	76.0	strict_singleton_or_sametaxon	UniRef90_A0A087B986
+phage	A0A1Q2U2V4	361	Vibrio phage pTD1	1938577	75.68	strict_singleton_or_sametaxon	UniRef90_A0A1Q2U2V4
+bacteria	A0A090WCM5	80	Jejuia pallidilutea	504487	75.62	strict_singleton_or_sametaxon	UniRef90_A0A090WCM5
+bacteria	A0A075NY70	67	Alteromonas australica	589873	75.62	strict_singleton_or_sametaxon	UniRef90_A0A075NY70
+phage	K4HZM3	64	Lactobacillus phage ATCC 8014-B2	1225795	75.37	strict_singleton_or_sametaxon	UniRef90_K4HZM3
+bacteria	A0A059XTR9	186	Leptospirillum ferriphilum YSK	1441628	75.25	strict_singleton_or_sametaxon	UniRef90_A0A059XTR9
+bacteria	A0A074M2V6	67	Erythrobacter longus	1044	75.06	strict_singleton_or_sametaxon	UniRef90_A0A074M2V6
+phage	A0A2Z5H8T7	149	Pseudomonas phage phCDa	2268587	74.81	strict_singleton_or_sametaxon	UniRef90_A0A2Z5H8T7
+bacteria	A0A060ZRL5	272	Streptomyces iranensis	576784	74.81	same_genus_mate	UniRef90_A0A2J7ZE89
+bacteria	A0A016QQ02	341	Deinococcus phoenicis	1476583	74.69	strict_singleton_or_sametaxon	UniRef90_A0A016QQ02
+bacteria	A0A075K5W9	247	Dyella japonica A8	1217721	74.69	strict_singleton_or_sametaxon	UniRef90_A0A075K5W9
+bacteria	A0A081L7Y7	119	Bacillus zhangzhouensis	1178540	74.56	strict_singleton_or_sametaxon	UniRef90_A0A081L7Y7
+bacteria	A0A090TKE4	96	Vibrio maritimus	990268	74.56	same_genus_mate	UniRef90_A0AAU8BPB1
+bacteria	A0A062VCI0	222	Hyphomonas polymorpha PS728	1280954	74.5	strict_singleton_or_sametaxon	UniRef90_A0A062VCI0
+bacteria	A0A011W2P9	209	Hominimerdicola alba SY3	1341156	74.06	strict_singleton_or_sametaxon	UniRef90_A0A011W2P9
+bacteria	A0A081XJ40	170	Streptomyces toyocaensis	55952	73.75	strict_singleton_or_sametaxon	UniRef90_A0A081XJ40
+bacteria	A0A089YY15	147	Streptomyces glaucescens	1907	73.62	strict_singleton_or_sametaxon	UniRef90_A0A089YY15
+bacteria	A0A073IU66	81	Synergistes jonesii	2754	73.62	strict_singleton_or_sametaxon	UniRef90_A0A073IU66
+bacteria	A0A084JXK4	122	Nonlabens ulvanivorans (Persicivirga ulvanivorans)	906888	73.5	same_genus_mate	UniRef90_A0A084JXK4
+bacteria	A0A084UC20	58	Nitratireductor basaltis	472175	73.44	strict_singleton_or_sametaxon	UniRef90_A0A084UC20
+bacteria	A0A022PM25	74	Photorhabdus aegyptia	2805098	73.38	same_genus_mate	UniRef90_A0A022PM25
+bacteria	A0A086N0B3	190	Streptomyces mutabilis	67332	73.31	same_genus_mate	UniRef90_A0ABY6BUJ3
+bacteria	A0A059KHC1	258	Sphaerotilus natans subsp. natans DSM 6575	1286631	73.31	strict_singleton_or_sametaxon	UniRef90_A0A059KHC1
+phage	B2ZYJ5	65	Ralstonia phage phiRSL1	1980924	73.08	strict_singleton_or_sametaxon	UniRef90_B2ZYJ5
+bacteria	A0A090Z1K1	60	Bacillus clarus	2338372	72.88	strict_singleton_or_sametaxon	UniRef90_A0A090Z1K1
+bacteria	A0A031FPN6	133	Microbacterium oleivorans	273677	72.19	strict_singleton_or_sametaxon	UniRef90_A0A031FPN6
+bacteria	A0A086MQZ5	77	Streptomyces mutabilis	67332	71.94	strict_singleton_or_sametaxon	UniRef90_A0A086MQZ5
+phage	A0A7M1RS34	113	uncultured phage cr6_1	2772085	71.52	strict_singleton_or_sametaxon	UniRef90_A0A7M1RS34
+bacteria	A0A081P0Y8	71	Paenibacillus tyrphae	1501230	71.5	same_genus_mate	UniRef90_A0A161S5F0
+bacteria	A0A085WQH0	70	Hyalangium minutum	394096	71.5	strict_singleton_or_sametaxon	UniRef90_A0A085WQH0
+bacteria	A0A090TXE6	156	Vibrio maritimus	990268	71.5	strict_singleton_or_sametaxon	UniRef90_A0A090TXE6
+bacteria	A0A076NPZ0	132	Corynebacterium imitans	156978	71.5	strict_singleton_or_sametaxon	UniRef90_A0A076NPZ0
+bacteria	A0A069PPW0	233	Caballeronia glathei	60547	71.44	cross_genus_mate_FAILS_orphan_test	UniRef90_B1FY60
+bacteria	A0A073JQE3	72	Bacillus manliponensis	574376	71.31	strict_singleton_or_sametaxon	UniRef90_A0A073JQE3
+bacteria	A0A081BAT1	59	Tepidicaulis marinus	1333998	71.31	strict_singleton_or_sametaxon	UniRef90_A0A081BAT1
+bacteria	A0A086MZV7	117	Streptomyces mutabilis	67332	70.69	strict_singleton_or_sametaxon	UniRef90_A0A086MZV7
+bacteria	A0A075R4A1	236	Brevibacillus laterosporus LMG 15441	1042163	70.31	same_genus_mate	UniRef90_A0A075R4A1
+bacteria	A0A085ZI04	101	Flavobacterium reichenbachii	362418	70.19	strict_singleton_or_sametaxon	UniRef90_A0A085ZI04
+bacteria	A0A017TD58	134	Chondromyces apiculatus (strain DSM 436 / NBRC 100084 / Cm a2)	1192034	70.19	strict_singleton_or_sametaxon	UniRef90_A0A017TD58
